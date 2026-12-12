@@ -43,6 +43,7 @@
 - [LLVM](#llvm)
 - [Lean](#lean)
 - [Lua](#lua)
+- [Luau](#luau)
 - [MATLAB](#matlab)
 - [MDX](#mdx)
 - [MLIR](#mlir)
@@ -627,6 +628,7 @@
 - [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) - Style definitions for nice terminal layouts 👄
 - [charmbracelet/glamour](https://github.com/charmbracelet/glamour) - Stylesheet-based markdown rendering for your CLI apps 💇🏻‍♀️
 - [charmbracelet/harmonica](https://github.com/charmbracelet/harmonica) - A simple, physics-based animation library 🎼
+- [usememos/memos](https://github.com/usememos/memos) - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 - [jpbruinsslot/slack-term](https://github.com/jpbruinsslot/slack-term) - Slack client for your terminal
 - [photoprism/photoprism](https://github.com/photoprism/photoprism) - AI-Powered Photos App 🌈💎✨
 - [syncthing/syncthing](https://github.com/syncthing/syncthing) - Open Source Continuous File Synchronization
@@ -810,7 +812,7 @@
 - [LarsenCundric/port-whisperer](https://github.com/LarsenCundric/port-whisperer) - A beautiful CLI tool to see what's running on your ports
 - [mixmark-io/turndown](https://github.com/mixmark-io/turndown) - 🛏 An HTML to Markdown converter written in JavaScript
 - [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) - A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.
-- [mine-cetinkaya-rundel/quarto-tdg](https://github.com/mine-cetinkaya-rundel/quarto-tdg) - Quarto: The Practical Guide
+- [mine-cetinkaya-rundel/quarto-tpg](https://github.com/mine-cetinkaya-rundel/quarto-tpg) - Quarto: The Practical Guide
 - [rastapasta/mapscii](https://github.com/rastapasta/mapscii) - 🗺  MapSCII is a Braille & ASCII world map renderer for your console - enter =&gt; telnet mapscii.me &lt;= on Mac (brew install telnet) and Linux, connect with PuTTY on Windows
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [EmilHvitfeldt/quarto-revealjs-editable](https://github.com/EmilHvitfeldt/quarto-revealjs-editable) - Repositioning and resizing of images and text directly in quarto revealjs slides
@@ -1115,6 +1117,7 @@
 
 ## Jupyter Notebook 
 
+- [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) - Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
 - [BipinJGT/Analyzing-HPC-Job-Wait-Times-under-Resource-Scaling-Using-Historical-Workload-Data](https://github.com/BipinJGT/Analyzing-HPC-Job-Wait-Times-under-Resource-Scaling-Using-Historical-Workload-Data) - 
 - [tyfei0216/virus_review_bib](https://github.com/tyfei0216/virus_review_bib) - 
 - [microsoft/mup](https://github.com/microsoft/mup) - maximal update parametrization (µP)
@@ -1722,6 +1725,10 @@
 - [z3t0/zwm](https://github.com/z3t0/zwm) - macOS window manager running on Hammerspoon
 - [michaelbeaumont/awesome-leaved](https://github.com/michaelbeaumont/awesome-leaved) - Layout for AwesomeWM based on i3 and arranging clients into containers
 
+## Luau 
+
+- [safzanpirani/tern-herdr](https://github.com/safzanpirani/tern-herdr) - Herdr inside Tern: native sidebar, Herdr tabs as Tern tabs, Herdr prefix keys
+
 ## MATLAB 
 
 - [maestro-project/maestro](https://github.com/maestro-project/maestro) - An analytical cost model evaluating DNN mappings (dataflows and tiling).
@@ -1814,6 +1821,7 @@
 
 ## Others 
 
+- [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) - 
 - [argonne-lcf/AuroraBugTracking](https://github.com/argonne-lcf/AuroraBugTracking) - 
 - [szabgab/pydigger-data](https://github.com/szabgab/pydigger-data) - 
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices
@@ -2027,8 +2035,14 @@
 
 ## Python 
 
+- [allenai/Vernier](https://github.com/allenai/Vernier) - Learning to resolve subkilometer surface weather from observations
+- [Oaklight/llm-rosetta-ext-contrib](https://github.com/Oaklight/llm-rosetta-ext-contrib) - Community extensions for llm-rosetta: vendor shims, sign-in exchanges and transports, one self-contained folder each. Install with `llm-rosetta ext install &lt;id&gt;`.
+- [N-R-K/Iosvmata](https://github.com/N-R-K/Iosvmata) - Custom Iosevka build somewhat mimicking PragmataPro
+- [weightspacelabs/theta](https://github.com/weightspacelabs/theta) - Theta - a foundation model of neural networks
+- [theblazehen/awesome-tern](https://github.com/theblazehen/awesome-tern) - A curated list of plugins, apps, tools and resources for Tern, Stencil's Rust-native neoterminal
+- [Oaklight/llm-rosetta-ext-argonne](https://github.com/Oaklight/llm-rosetta-ext-argonne) - Argonne extensions for llm-rosetta: the Argo, ALCF and AskSage shims and the `llm-rosetta argo tunnel` SSH tunnel command.
 - [dexpota/kitty-themes](https://github.com/dexpota/kitty-themes) - A collection of themes for kitty terminal 😻
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker mod
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel
 - [argonne-lcf/alcf4_aibenchmarks](https://github.com/argonne-lcf/alcf4_aibenchmarks) - 
 - [allenai/olmicro](https://github.com/allenai/olmicro) - 
 - [datologyai/zephon](https://github.com/datologyai/zephon) - Fast, flexible, elastically deterministic data loading for foundation model training
@@ -2101,7 +2115,7 @@
 - [deepseek-ai/TileKernels](https://github.com/deepseek-ai/TileKernels) - A kernel library written in tilelang
 - [NVIDIA-NeMo/Emerging-Optimizers](https://github.com/NVIDIA-NeMo/Emerging-Optimizers) - 
 - [dcolinmorgan/herdr-remote](https://github.com/dcolinmorgan/herdr-remote) - Monitor and drive your herdr agents from menu bar, phone, or Telegram. Zero config locally. Free tunnel for remote. No Tailscale needed.
-- [alxndrTL/little-book-rl](https://github.com/alxndrTL/little-book-rl) - The Little Book of Reinforcement Learning
+- [alxndrTL/little-book-rl](https://github.com/alxndrTL/little-book-rl) - The Little Book of Reinforcement Learning [EN, FR]
 - [Soju06/codex-lb](https://github.com/Soju06/codex-lb) - Codex/ChatGPT multiple account load balancer & proxy with usage tracking, dashboard, and OpenCode-compatible endpoints
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) - 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engi
 - [bufbuild/protobuf-py](https://github.com/bufbuild/protobuf-py) - Idiomatic Protocol Buffers for Python.
@@ -2619,7 +2633,7 @@
 - [huggingface/peft](https://github.com/huggingface/peft) - 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.
 - [jax-ml/bayeux](https://github.com/jax-ml/bayeux) - State of the art inference for your bayesian models.
 - [ColCarroll/bayeux](https://github.com/ColCarroll/bayeux) - 
-- [SciPhi-AI/agent-search](https://github.com/SciPhi-AI/agent-search) - AgentSearch is a framework for powering search agents and enabling customizable local search.
+- [ehl-markets/agent-search](https://github.com/ehl-markets/agent-search) - AgentSearch is a framework for powering search agents and enabling customizable local search.
 - [VikParuchuri/texify](https://github.com/VikParuchuri/texify) - Math OCR model that outputs LaTeX and markdown
 - [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) - Go ahead and axolotl questions
 - [datalab-to/marker](https://github.com/datalab-to/marker) - Convert PDF to markdown + JSON quickly with high accuracy
@@ -3221,7 +3235,7 @@
 - [prompt-toolkit/ptpython](https://github.com/prompt-toolkit/ptpython) - A better Python REPL
 - [intake/intake](https://github.com/intake/intake) - Intake is a lightweight package for finding, investigating, loading and disseminating data.
 - [YelpArchive/gprof2dot](https://github.com/YelpArchive/gprof2dot) - Converts profiling output to a dot graph.
-- [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) - Ongoing research training transformer models at scale
+- [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) - Framework for distributed pre-training and post-training of generative AI models.
 - [cqsl/neural-cluster-update](https://github.com/cqsl/neural-cluster-update) - Code for 'Unbiased Monte Carlo Cluster Updates with Autoregressive Neural Networks'.
 - [true3dco/splashgen](https://github.com/true3dco/splashgen) - Rapidly build landing pages in &lt;20 lines of python
 - [larose/utt](https://github.com/larose/utt) - Ultimate Time Tracker - A simple command-line time tracker written in Python
@@ -3850,6 +3864,7 @@
 
 ## Rust 
 
+- [tinybrowser-dev/tinybrowser](https://github.com/tinybrowser-dev/tinybrowser) - A pretty tiny browser you can embed anywhere.
 - [OlaProeis/Ferrite](https://github.com/OlaProeis/Ferrite) - A fast, lightweight text editor for Markdown, JSON, YAML, and TOML files. Built with Rust and egui for a native, responsive experience.
 - [openai/mcpfs](https://github.com/openai/mcpfs) - MCP Filesystem Tools
 - [earth-mover/icechunk](https://github.com/earth-mover/icechunk) - Open-source, cloud-native transactional tensor storage engine
@@ -4455,6 +4470,8 @@
 
 ## TypeScript 
 
+- [achimala/claude-toons](https://github.com/achimala/claude-toons) - Replace your Claude status spinner with dynamically generated cartoons
+- [zenbu-labs/terminal-code](https://github.com/zenbu-labs/terminal-code) - VS Code in the terminal
 - [markdoc/markdoc](https://github.com/markdoc/markdoc) - A powerful, flexible, Markdown-based authoring framework.
 - [Ocean-Industries-Concept-Lab/openbridge-webcomponents](https://github.com/Ocean-Industries-Concept-Lab/openbridge-webcomponents) - OpenBridge design system implemented as Lit-based web components with support for all major frontend frameworks.
 - [GZHN/taste-profile](https://github.com/GZHN/taste-profile) - Take control of your Spotify taste profile. Easily manage playlist and track exclusions, individually or in bulk, directly within Spotify.
@@ -4664,7 +4681,7 @@
 - [mii-key/obsidian-links](https://github.com/mii-key/obsidian-links) - manipulate & manage obisidian links
 - [liamcain/obsidian-daily-notes-interface](https://github.com/liamcain/obsidian-daily-notes-interface) - Package to create, open, and find daily notes from your Obsidian plugin
 - [harbassan/spicetify-apps](https://github.com/harbassan/spicetify-apps) - A collection of spicetify custom apps to improve your spotify experience.
-- [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) - Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video and governed AI, built for defense and government.
+- [RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) - Open-source, secure collaboration for defense and government.
 - [fabiospampinato/shosho](https://github.com/fabiospampinato/shosho) - A modern and powerful shortcuts management library.
 - [giscus/giscus](https://github.com/giscus/giscus) - A commenting system powered by GitHub Discussions. :octocat: :speech_balloon: :gem:
 - [shikijs/shiki](https://github.com/shikijs/shiki) - A beautiful yet powerful syntax highlighter
@@ -4710,7 +4727,6 @@
 - [ospfranco/sol](https://github.com/ospfranco/sol) - MacOS launcher & command palette
 - [ebullient/obsidian-task-collector](https://github.com/ebullient/obsidian-task-collector) - Manage tasks and logs within an Obsidian note.
 - [heroui-inc/heroui](https://github.com/heroui-inc/heroui) - 🚀 Beautiful, fast and modern React UI library. (Previously NextUI)
-- [usememos/memos](https://github.com/usememos/memos) - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 - [jupyterlab-contrib/jupyter-ui-toolkit](https://github.com/jupyterlab-contrib/jupyter-ui-toolkit) - UI Toolkit for Jupyter
 - [chhoumann/quickadd](https://github.com/chhoumann/quickadd) - QuickAdd for Obsidian
 - [hans/obsidian-citation-plugin](https://github.com/hans/obsidian-citation-plugin) - Obsidian plugin which integrates your academic reference manager with the Obsidian editor. Search your references from within Obsidian and automatically create and reference literature notes for paper
