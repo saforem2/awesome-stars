@@ -1504,7 +1504,7 @@
 - [tristanbuckmaster/navier-stokes](https://github.com/tristanbuckmaster/navier-stokes) - 
 - [yang-mills-group/OpenAI-YM-20261028](https://github.com/yang-mills-group/OpenAI-YM-20261028) - OpenAI construction of pure Yang-Mills obtained 10/28/2026
 - [anthropics/FlashProve](https://github.com/anthropics/FlashProve) - A research prototype for zero-knowledge proofs of AI inference. Not maintained.
-- [anaxia-research/4Y-M](https://github.com/anaxia-research/4Y-M) - 
+- [anaxia-research/4Y-M](https://github.com/anaxia-research/4Y-M) - Proof of the Yang–Mills Mass Gap on ℝ⁴ from Two Finite Tori
 - [openai/math](https://github.com/openai/math) - 
 - [leanprover-community/physlib](https://github.com/leanprover-community/physlib) - A project to digitalise results from physics into Lean.
 - [math-inc/strongpnt](https://github.com/math-inc/strongpnt) - 
