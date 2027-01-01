@@ -215,6 +215,7 @@
 
 ## C++ 
 
+- [pgmesa/raxis](https://github.com/pgmesa/raxis) - A readable re-implementation of PyTorch's core (ATen tensors + autograd) in C++20 with Python bindings, aiming at PyTorch-level performance.
 - [freiversum/gnomos](https://github.com/freiversum/gnomos) - Sonos controller for Linux: a native GNOME app (GTK 4, libadwaita). Local network only, no Sonos account.
 - [intel/xpumanager](https://github.com/intel/xpumanager) - 
 - [mps-ddp/mccl](https://github.com/mps-ddp/mccl) - metal collective communication library (pytorch DDP)
@@ -783,6 +784,7 @@
 - [OftenUser/ImpossibleGame](https://github.com/OftenUser/ImpossibleGame) - 
 - [sylvainhalle/textidote](https://github.com/sylvainhalle/textidote) - Spelling, grammar and style checking on LaTeX documents
 - [MisterBooo/LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) - Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com）
+- [GarrettBeatty/arXiv-eXplorer](https://github.com/GarrettBeatty/arXiv-eXplorer) - arXiv eXplorer - Mobile App for arxiv.org
 - [jlegewie/zotfile](https://github.com/jlegewie/zotfile) - Zotero plugin to manage your attachments: automatically rename, move, and attach PDFs (or other files) to Zotero items, sync PDFs from your Zotero library to your (mobile) PDF reader (e.g. an iPad, An
 - [janishar/mit-deep-learning-book-pdf](https://github.com/janishar/mit-deep-learning-book-pdf) - MIT Deep Learning Book in PDF format (complete and parts) by Ian Goodfellow, Yoshua Bengio and Aaron Courville
 - [openpixi/openpixi](https://github.com/openpixi/openpixi) - Open Colored Particle-in-Cell (CPIC) simulator
@@ -976,7 +978,6 @@
 - [eduardolima93/playlist-manager](https://github.com/eduardolima93/playlist-manager) - Playlist manager for Spotify
 - [JMPerez/c](https://github.com/JMPerez/c) - A collaborative listening room using Spotify
 - [varkor/quiver](https://github.com/varkor/quiver) - A modern commutative diagram editor for the web.
-- [GarrettBeatty/arXiv-eXplorer](https://github.com/GarrettBeatty/arXiv-eXplorer) - arXiv eXplorer - Mobile App for arxiv.org
 - [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) - :zap: Dynamically generated stats for your github readmes
 - [antonioru/beautiful-react-diagrams](https://github.com/antonioru/beautiful-react-diagrams) - 💎 A collection of lightweight React components and hooks to build diagrams with ease 💎
 - [eleurent/phd-defense](https://github.com/eleurent/phd-defense) - 
@@ -2041,7 +2042,6 @@
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - [linkedin/Liger-Kernel](https://github.com/linkedin/Liger-Kernel) - Efficient Triton Kernels for LLM Training
 - [facebookresearch/agentbox](https://github.com/facebookresearch/agentbox) - AgentBox is a distributed container orchestrator for AI agents.
-- [Gradiated/grad](https://github.com/Gradiated/grad) - Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 - [allenai/Vernier](https://github.com/allenai/Vernier) - Learning to resolve subkilometer surface weather from observations
 - [Oaklight/llm-rosetta-ext-contrib](https://github.com/Oaklight/llm-rosetta-ext-contrib) - Community extensions for llm-rosetta: vendor shims, sign-in exchanges and transports, one self-contained folder each. Install with `llm-rosetta ext install &lt;id&gt;`.
 - [N-R-K/Iosvmata](https://github.com/N-R-K/Iosvmata) - Custom Iosevka build somewhat mimicking PragmataPro
@@ -3872,8 +3872,10 @@
 
 ## Rust 
 
+- [sunmodza/picgrep](https://github.com/sunmodza/picgrep) - Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.
 - [Sylviromi/brochure](https://github.com/Sylviromi/brochure) - A terminal RSS reader built with Ratatui.
 - [anthropics/rattle](https://github.com/anthropics/rattle) - 
+- [Gradiated/grad](https://github.com/Gradiated/grad) - Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 - [plainprince/pwb](https://github.com/plainprince/pwb) - PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compre
 - [tinybrowser-dev/tinybrowser](https://github.com/tinybrowser-dev/tinybrowser) - A pretty tiny browser you can embed anywhere.
 - [OlaProeis/Ferrite](https://github.com/OlaProeis/Ferrite) - A fast, lightweight text editor for Markdown, JSON, YAML, and TOML files. Built with Rust and egui for a native, responsive experience.
@@ -3901,6 +3903,7 @@
 - [mijowi/edamame](https://github.com/mijowi/edamame) - A Terminal Markdown editor
 - [iamrohithrnair/emeraldian](https://github.com/iamrohithrnair/emeraldian) - A terminal UI for your Obsidian vault: live-preview notes, backlinks, images, a force-directed graph and an assistant
 - [smarzban/tsk](https://github.com/smarzban/tsk) - tsk, a Linear/Notion alternative that stays in the terminal: a shared task board for you and your agents. TUI for you, CLI for them.
+- [ahmd-sh/hntui](https://github.com/ahmd-sh/hntui) - browse hackernews like a hacker
 - [nicosuave/memex](https://github.com/nicosuave/memex) - Search Claude Code, Codex, Pi, OpenCode, Github Copilot & Cursor transcripts. Resume sessions. Track tokens.
 - [graykode/abtop](https://github.com/graykode/abtop) - Like htop, but for AI coding agents. Monitor Claude    Code & Codex CLI sessions, tokens, context window,    rate limits, and ports in real-time.
 - [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) - Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
@@ -4100,7 +4103,7 @@
 - [tranxuanthang/lrclib](https://github.com/tranxuanthang/lrclib) - LRCLIB server written in Rust with Axum and SQLite3 database
 - [EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs) - Fast, flexible LLM inference
 - [aome510/spotify-player](https://github.com/aome510/spotify-player) - A Spotify player in the terminal with full feature parity
-- [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) - The zero configuration build tool for the web. 📦🚀
+- [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) - The batteries-included build tool for the web. 📦🚀
 - [Y2Z/monolith](https://github.com/Y2Z/monolith) - ⬛️ GUI/CLI tool and library for saving complete web pages as a single HTML file
 - [volllly/rotz](https://github.com/volllly/rotz) - Fully cross platform dotfile manager and dev environment bootstrapper written in Rust.
 - [Orange-OpenSource/hurl](https://github.com/Orange-OpenSource/hurl) - Hurl, run and test HTTP requests with plain text.
@@ -4506,7 +4509,6 @@
 - [ledgesh/ledge](https://github.com/ledgesh/ledge) - 
 - [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) - Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge gr
 - [AltanS/collie](https://github.com/AltanS/collie) - Herdr and Rex mobile app for Android and iPhone. ColliePWA shows Claude Code, Codex, OpenCode or pi on your phone: read the chat or the screen, reply by text or voice, get push alerts. Self-hosted PWA
-- [ahmd-sh/hntui](https://github.com/ahmd-sh/hntui) - browse hackernews like a hacker
 - [reladraw/reladraw](https://github.com/reladraw/reladraw) - A text diagram language where you say where things go. Playground: reladraw.github.io/reladraw
 - [silverbulletmd/silverbullet](https://github.com/silverbulletmd/silverbullet) - The malleable knowledge base for you and your team. Powered by Markdown and Lua.
 - [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
